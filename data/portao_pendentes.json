@@ -1349,5 +1349,86 @@
     "status": "pendente",
     "link": "https://sipac.ufrn.br/public/jsp/processos/processo_detalhado.jsf?id=1245092",
     "descoberto_em": "2026-11-27"
+  },
+  {
+    "processo_id": 1247561,
+    "numero": "23077.189345/2026-52",
+    "assunto": "CONTRATAÇÃO DE SERVIÇOS CONTINUADOS COM DEDICAÇÃO EXCLUSIVA DE MÃO DE OBRA PARA LIMPEZA E CONSERVAÇÃO NAS ÁREAS URBANAS.",
+    "primeiro_documento": "DOCUMENTO DE FORMALIZAÇÃO DA DEMANDA DIGITAL (DFD DIGITAL)",
+    "status": "pendente",
+    "link": "https://sipac.ufrn.br/public/jsp/processos/processo_detalhado.jsf?id=1247561",
+    "descoberto_em": "2026-12-04"
+  },
+  {
+    "processo_id": 1247321,
+    "numero": "23077.188440/2026-39",
+    "assunto": "SOLICITAÇÃO DE MANUTENÇÃO CORRETIVA DO EQUIPAMENTO \"MEDIDOR DE ATIVIDADE DE ÁGUA (AW)\" DO LABORATÓRIO DE ANÁLISES E BIOQUÍMICA DE ALIMENTOS DA FACISA",
+    "primeiro_documento": "OFÍCIO",
+    "status": "pendente",
+    "link": "https://sipac.ufrn.br/public/jsp/processos/processo_detalhado.jsf?id=1247321",
+    "descoberto_em": "2026-12-04"
+  },
+  {
+    "processo_id": 1246831,
+    "numero": "23077.187041/2026-51",
+    "assunto": "AQUISIÇÃO DE VEÍCULO POR MEIO DE ADESÃO À ATA DE REGISTRO DE PREÇOS",
+    "primeiro_documento": "OFÍCIO",
+    "status": "pendente",
+    "link": "https://sipac.ufrn.br/public/jsp/processos/processo_detalhado.jsf?id=1246831",
+    "descoberto_em": "2026-12-04"
+  },
+  {
+    "processo_id": 1246650,
+    "numero": "23077.186401/2026-05",
+    "assunto": "AQUISIÇÃO DE EQUIPAMENTOS DE TIC - ATIVOS DE REDE.",
+    "primeiro_documento": "PROTOCOLO DE ANÁLISE DE REQUISIÇÕES PARA COMPRA",
+    "status": "pendente",
+    "link": "https://sipac.ufrn.br/public/jsp/processos/processo_detalhado.jsf?id=1246650",
+    "descoberto_em": "2026-12-04"
+  },
+  {
+    "processo_id": 1246649,
+    "numero": "23077.186400/2026-52",
+    "assunto": "AQUISIÇÃO DE EQUIPAMENTOS HIDRÁULICOS E ELÉTRICOS",
+    "primeiro_documento": "PROTOCOLO DE ANÁLISE DE REQUISIÇÕES PARA COMPRA",
+    "status": "pendente",
+    "link": "https://sipac.ufrn.br/public/jsp/processos/processo_detalhado.jsf?id=1246649",
+    "descoberto_em": "2026-12-04"
+  },
+  {
+    "processo_id": 1246648,
+    "numero": "23077.186398/2026-11",
+    "assunto": "AQUISIÇÃO DE MÁQUINAS E EQUIPAM. DE NATUREZA INDUSTRIAL",
+    "primeiro_documento": "PROTOCOLO DE ANÁLISE DE REQUISIÇÕES PARA COMPRA",
+    "status": "pendente",
+    "link": "https://sipac.ufrn.br/public/jsp/processos/processo_detalhado.jsf?id=1246648",
+    "descoberto_em": "2026-12-04"
+  },
+  {
+    "processo_id": 1246632,
+    "numero": "23077.186359/2026-14",
+    "assunto": "PROCESSO Nº 23077.186188/2026-23 - PCA 26|27 - PLANEJAMENTO DE LICITAÇÃO GLP (3004)",
+    "primeiro_documento": "OFÍCIO",
+    "status": "pendente",
+    "link": "https://sipac.ufrn.br/public/jsp/processos/processo_detalhado.jsf?id=1246632",
+    "descoberto_em": "2026-12-04"
+  },
+  {
+    "processo_id": 1246585,
+    "numero": "23077.186198/2026-69",
+    "assunto": "SOLICITAÇÃO DE ADESÃO: CADEIRA DE RODA BANHO",
+    "primeiro_documento": "OFÍCIO",
+    "status": "pendente",
+    "link": "https://sipac.ufrn.br/public/jsp/processos/processo_detalhado.jsf?id=1246585",
+    "descoberto_em": "2026-12-04"
+  },
+  {
+    "processo_id": 1246584,
+    "numero": "23077.186188/2026-23",
+    "assunto": "PCA 26|27 - PLANEJAMENTO DE LICITAÇÃO MATERIAL DE EXPEDIENTE (3016)",
+    "primeiro_documento": "OFÍCIO",
+    "status": "pendente",
+    "link": "https://sipac.ufrn.br/public/jsp/processos/processo_detalhado.jsf?id=1246584",
+    "descoberto_em": "2026-12-04"
   }
 ]
