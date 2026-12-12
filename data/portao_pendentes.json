@@ -1430,5 +1430,32 @@
     "status": "pendente",
     "link": "https://sipac.ufrn.br/public/jsp/processos/processo_detalhado.jsf?id=1246584",
     "descoberto_em": "2026-12-04"
+  },
+  {
+    "processo_id": 1249959,
+    "numero": "23077.195055/2026-48",
+    "assunto": "PLANEJAMENTO DE CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM PRESTAÇÃO DE SERVIÇOS CONTINUADOS DE MANUTENÇÃO PREDIAL, COM DEDICAÇÃO EXCLUSIVA DE MÃO DE OBRA.",
+    "primeiro_documento": "CÓPIA DE OFÍCIO",
+    "status": "pendente",
+    "link": "https://sipac.ufrn.br/public/jsp/processos/processo_detalhado.jsf?id=1249959",
+    "descoberto_em": "2026-12-12"
+  },
+  {
+    "processo_id": 1249933,
+    "numero": "23077.194961/2026-25",
+    "assunto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇO CONTINUADO COM DEDICAÇÃO EXCLUSIVA DE MAO DE OBRA DE MOTORISTA, PARA ATENDER ÀS DEMANDAS DE DESLOCAMENTO DA UFRN POR 12 MESES.",
+    "primeiro_documento": "DOCUMENTO DE FORMALIZAÇÃO DA DEMANDA DIGITAL (DFD DIGITAL)",
+    "status": "pendente",
+    "link": "https://sipac.ufrn.br/public/jsp/processos/processo_detalhado.jsf?id=1249933",
+    "descoberto_em": "2026-12-12"
+  },
+  {
+    "processo_id": 1248395,
+    "numero": "23077.192048/2026-94",
+    "assunto": "CONTRATAÇÃO DE SERVIÇO DE TELEFONIA MÓVEL",
+    "primeiro_documento": "TERMO ADITIVO",
+    "status": "pendente",
+    "link": "https://sipac.ufrn.br/public/jsp/processos/processo_detalhado.jsf?id=1248395",
+    "descoberto_em": "2026-12-12"
   }
 ]
