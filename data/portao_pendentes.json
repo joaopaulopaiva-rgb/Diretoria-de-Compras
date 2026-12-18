@@ -1457,5 +1457,14 @@
     "status": "pendente",
     "link": "https://sipac.ufrn.br/public/jsp/processos/processo_detalhado.jsf?id=1248395",
     "descoberto_em": "2026-12-12"
+  },
+  {
+    "processo_id": 1250978,
+    "numero": "23077.198345/2026-43",
+    "assunto": "PROCESSO DE PLANEJAMENTO PARA AQUISIÇÃO DE GLP ENVASADO EM BOTIJOES P-13.",
+    "primeiro_documento": "OFÍCIO",
+    "status": "pendente",
+    "link": "https://sipac.ufrn.br/public/jsp/processos/processo_detalhado.jsf?id=1250978",
+    "descoberto_em": "2026-12-18"
   }
 ]
