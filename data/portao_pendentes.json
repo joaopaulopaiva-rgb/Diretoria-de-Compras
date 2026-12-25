@@ -1466,5 +1466,14 @@
     "status": "pendente",
     "link": "https://sipac.ufrn.br/public/jsp/processos/processo_detalhado.jsf?id=1250978",
     "descoberto_em": "2026-12-18"
+  },
+  {
+    "processo_id": 1251809,
+    "numero": "23077.201358/2026-15",
+    "assunto": "CONTRATAÇÃO CENTRALIZADA DE SUÍTES E SOFTWARES BIM (BUILDING INFORMATION MODELING - MODELAGEM DA INFORMAÇÃO DA CONSTRUÇÃO)",
+    "primeiro_documento": "DESPACHO",
+    "status": "pendente",
+    "link": "https://sipac.ufrn.br/public/jsp/processos/processo_detalhado.jsf?id=1251809",
+    "descoberto_em": "2026-12-25"
   }
 ]
