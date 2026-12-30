@@ -784,7 +784,7 @@
     "subetapa": "Último documento: ANÁLISE DE PARECER JURÍDICO (16/12/2026) · Última movimentação: COMPRAS - DIVISÃO DE FASE INTERNA DE COMPRAS (11.02.09.01) → COMPRAS - DIVISÃO DE FASE INTERNA DE COMPRAS (11.02.09.01) (12/08/2026 08:14)",
     "categoria": "unidades",
     "unidade": "DFI - Divisão de Fase Interna de Compras",
-    "data": "28/12/2026",
+    "data": "30/12/2026",
     "dataCriacao": "25/06/2025",
     "gestor": "Jorge Henrique Teotonio de Lima Melo",
     "pregao": "23077.106361/2026-18",
@@ -815,6 +815,10 @@
     "responsaveisDfi": {
       "irp": "Marilia Linhares de Sousa",
       "elaboracaoEdital": "Stefferson Alves Sarthour"
+    },
+    "responsaveisDfe": {
+      "pregoeiro": "Adriana da Silva Cardoso",
+      "equipeApoio": "Andrea Lopes de Figueiredo"
     }
   },
   {
